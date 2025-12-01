@@ -1,0 +1,34 @@
+p {
+    text-align: justify;
+    background-color: rgb(224, 229, 147);
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    background-color: rgb(214, 188, 153);
+    padding: 10px;
+}
+
+h2 {
+    background-color: rgb(214, 188, 153);
+    padding: 5px;
+}
+
+.imagen {
+    text-align: center;
+}
+
+footer {
+    background-color: #004d80;
+    color: white;
+    text-align: right;
+}
+
+footer a {
+    color: #a6e3ff;
+}
+
+footer a:hover {
+    background-color: rgb(255, 244, 146);
+}
